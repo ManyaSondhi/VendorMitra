@@ -1,0 +1,10 @@
+# Environment variables and secrets
+.env
+
+# Node build output
+node_modules/
+build/
+dist/
+
+# Logs
+*.log
